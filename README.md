@@ -10,6 +10,7 @@ This repository contains all of my course assignments, organized in a separate f
 | 4   | Error and File Handling Assignment  | [Error_and_File_Handling_Assignment.ipynb](https://github.com/LiaqatAfridi/Assignments/blob/main/04_Error_and_File_Handling_Assignment/Error_and_File_Handling_Assignment.ipynb)             |
 | 5   | Python OOPs Assignment  | [Python_OOPs_Assignment.ipynb](https://github.com/LiaqatAfridi/Assignments/blob/main/05_Python_OOPs_Assignment/Python_OOPs_Assignment.ipynb)             |
 | 6   | Pandas Assignment  | [Movie_Data_Assignment.ipynb](https://github.com/LiaqatAfridi/Assignments/blob/main/06_Pandas/Movie_Data_Assignment.ipynb)             |
+| 7   | EDA Assignment  | [EDA_Assignment.ipynb](https://github.com/LiaqatAfridi/Assignments/blob/main/07_EDA_Assignment/EDA_Assignment.ipynb)             |
 
 
 
