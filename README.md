@@ -11,7 +11,8 @@ This repository contains all of my course assignments, organized in a separate f
 | 5   | Python OOPs Assignment  | [Python_OOPs_Assignment.ipynb](https://github.com/LiaqatAfridi/Assignments/blob/main/05_Python_OOPs_Assignment/Python_OOPs_Assignment.ipynb)             |
 | 6   | Pandas Assignment  | [Movie_Data_Assignment.ipynb](https://github.com/LiaqatAfridi/Assignments/blob/main/06_Pandas/Movie_Data_Assignment.ipynb)             |
 | 7   | EDA Assignment  | [EDA_Assignment.ipynb](https://github.com/LiaqatAfridi/Assignments/blob/main/07_EDA_Assignment/EDA_Assignment.ipynb)             |
-
+| 8   | Superstore Assignment  | [Superstore_Sales_Analysis_Assignment.ipynb](https://github.com/LiaqatAfridi/Assignments/blob/main/08_Superstore/Superstore_Sales_Analysis_Assignment.ipynb)  
+| 9   | Ml Assignment  | [Housing_Price_Prediction.ipynb](https://github.com/LiaqatAfridi/Assignments/blob/main/09_Ml/Housing_Price_Prediction.ipynb)  
 
 
 
